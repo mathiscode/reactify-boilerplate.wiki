@@ -8,10 +8,10 @@ Once you have a Client ID:
 
 Edit `.env` or your environment variables and set `USE_GOOGLE_OAUTH=true` and `GOOGLE_OAUTH_CLIENT_ID=yourclientid`
 
-Edit `client/src/config/keys.json` and set `GoogleLoginEnabled = true` and `GoogleClientID = 'yourclientid'`
+Edit `client/src/config/keys.js` and set `GoogleLoginEnabled = true` and `GoogleClientID = 'yourclientid'`
 
 # How do I disable Google OAuth?
 
 Edit `.env` or your environment variables and set `USE_GOOGLE_OAUTH=false`
 
-Edit `client/src/config/keys.json` and set `GoogleLoginEnabled = false`
+Edit `client/src/config/keys.js` and set `GoogleLoginEnabled = false`
