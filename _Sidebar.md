@@ -1,4 +1,4 @@
-**[HOME](https://github.com/mathiscode/reactify-boilerplate/wiki)**
+**[Home](https://github.com/mathiscode/reactify-boilerplate/wiki)**
 
 **[README](https://github.com/mathiscode/reactify-boilerplate#readme)**
 
